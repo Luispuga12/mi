@@ -24,7 +24,7 @@ https://capomo01-enitv.eninetworks.com/locales_vbmedia_publico/index.m3u8
 #EXTINF:-1 tvg-id="enlace" tvg-name="" group-title="Otros Canales" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/enlace.png", Enlace
 https://11554-1.b.cdn13.com/EnlaceTV/smil:enlace-hd.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="LOVE NATURE" tvg-name="" group-title="Otros Canales" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/love_nature.png", LOVE NATURE
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=3363
+https://bantel-cdn1.iptvperu.tv:1936/ZyphraCast/love-nature/chunks.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" group-title="Otros Canales " tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/multimedios_laguna.png", Multimedios Laguna
 https://mdstrm.com/live-stream-playlist/57bf686a61ff39e1085d43e1.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="" tvg-name="" group-title="Otros Canales" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/multimedios_guadalajara.png", Multimedios Guadalajara
@@ -36,7 +36,7 @@ https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8?
 #EXTINF:-1 tvg-id="" tvg-name="" group-title="Otros Canales" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/i-sat.png", I-SAT 
 http://38.65.175.116:8000/play/a0b2/index.m3u8
 #EXTINF:-1 tvg-id="SEIS +" tvg-name="" group-title="Otros Canales" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/multimedios_cdmx.png", Multimedios CDMX
-https://mdstrm.com/live-stream-playlist/5f2d9d6ff17144074bd8a284.m3u8?uid=tvhGwXJZXYuPiYWrmIOggI8oIfKXCVTm&sid=GNYzZoFeb4VrCwta6W0rRNWgopHn7NWd&pid=pT8rYGIHGjwlsD0x1pEgdQSuhvdbXQ1M&pid_dvr=axlNaBjbiZE7E55FcoycPnoWPa5DMxJj&an=multimedios-radio-app-web&at=web-app&av=v7.0.127&ref=https%3A%2F%2Fwww.multimediostv.com%2F&res=1018x570&without_cookies=false&listenerid=&dnt=true&adInsertionSessionId=124a5edf-975c-40f9-a1ad-dbd085cf108a&CMCD=cid%3D%225f2d9d6ff17144074bd8a284%22%2Cmtp%3D500%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22pT8rYGIHGjwlsD0x1pEgdQSuhvdbXQ1M%22%2Csu
+https://mdstrm.com/live-stream-playlist/5f2d9d6ff17144074bd8a284.m3u8?uid=tvhGwXJZXYuPiYWrmIOggI8oIfKXCVTm&sid=B4fC1bXC9LD4wUld6GSWBm7Gyrl7Po5F&pid=KIGaNd8ckB6goQoc6JEHPDqoriTAyBun&pid_dvr=cWJREA3To3Toy6EPUJ4Y3tjfzlZbZL3C&an=multimedios-radio-app-web&at=web-app&av=v7.1.25&ref=https%3A%2F%2Fwww.multimediostv.com%2F&res=1018x570&without_cookies=false&listenerid=&dnt=true&adInsertionSessionId=77401965-a0e5-4ba6-935b-6935ea8c558c&CMCD=cid%3D%225f2d9d6ff17144074bd8a284%22%2Cmtp%3D500%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22KIGaNd8ckB6goQoc6JEHPDqoriTAyBun%22%2Csu
 #EXTINF:-1 tvg-id="telemundo_mexico" tvg-name="" group-title="Otros Canales" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/telemundo.png", TELEMUNDO
 http://38.65.175.116:8000/play/a0mg/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" group-title="Otros Canales" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/kanal_d_drama.png", Kanal D Drama
@@ -48,7 +48,7 @@ https://5ca9af4645e15.streamlock.net/rtv/videortv/playlist.m3u8
 #EXTINF:-1 tvg-id="azteca_7" tvg-name="" group-title="Otros Canales" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/az_7.png", AZ 7
 https://mdstrm.com/live-stream-playlist/609ad46a7a441137107d7a81.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" group-title="Otros Canales" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/multimedios_mty.png", MULTIMEDIOS MTY
-https://mdstrm.com/live-stream-playlist/57b4dbf5dbbfc8f16bb63ce1.m3u8?uid=tvhGwXJZXYuPiYWrmIOggI8oIfKXCVTm&sid=GNYzZoFeb4VrCwta6W0rRNWgopHn7NWd&pid=jyggItXYv416ZzoZ3opmEwcppMzA8Uz0&pid_dvr=uEmsPq3UKzqevXnqbqee3RXw2lvW5Q1Z&an=multimedios-radio-app-web&at=web-app&av=v7.0.127&ref=https%3A%2F%2Fwww.multimediostv.com%2F&res=1018x570&without_cookies=false&listenerid=&dnt=true&adInsertionSessionId=6cb86b32-b943-4fc2-ba42-89762c377df2&CMCD=cid%3D%2257b4dbf5dbbfc8f16bb63ce1%22%2Cmtp%3D500%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22jyggItXYv416ZzoZ3opmEwcppMzA8Uz0%22%2Csu
+https://mdstrm.com/live-stream-playlist/57b4dbf5dbbfc8f16bb63ce1.m3u8?uid=tvhGwXJZXYuPiYWrmIOggI8oIfKXCVTm&sid=B4fC1bXC9LD4wUld6GSWBm7Gyrl7Po5F&pid=4wfvYODJiCN3NpsCBV3SIW7pc3hIivJQ&pid_dvr=maDxZ8hgVrMTiQFspFvO5XnISV3kukn8&an=multimedios-radio-app-web&at=web-app&av=v7.1.25&ref=https%3A%2F%2Fwww.multimediostv.com%2F&res=1018x570&without_cookies=false&listenerid=&dnt=true&adInsertionSessionId=66f9d80b-add1-4ef0-8f87-58153e700cbd&CMCD=cid%3D%2257b4dbf5dbbfc8f16bb63ce1%22%2Cmtp%3D500%2Cot%3Dm%2Csf%3Dh%2Csid%3D%224wfvYODJiCN3NpsCBV3SIW7pc3hIivJQ%22%2Csu
 #EXTINF:-1 tvg-id="" tvg-name="" group-title="Otros Canales" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/tve.png", Tve 
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_576.m3u8
 #EXTINF:-1 tvg-id="caracol_internacional" tvg-name="" group-title="Otros Canales" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/caracol.png", Caracol
@@ -80,7 +80,7 @@ https://mdstrm.com/live-stream-playlist/609b243156cca108312822a6.m3u8
 #EXTINF:-1 tvg-id="Quiero tv" tvg-name="" group-title="Otros Canales" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/quiero_tv.png", Quiero tv
 https://stream.ontvmx.com/ontv/ghxTYEQmKkB2UJyVuW/playlist.m3u8
 #EXTINF:-1 tvg-id="Capital 21" tvg-name="" group-title="Otros Canales" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/capital_21.png", Capital 21
-https://video.cdmx.gob.mx/redes/stream.m3u8
+https://video.cdmx.gob.mx/hls/stream.m3u8
 #EXTINF:-1 tvg-id="adn_noticias" tvg-name="" group-title="Otros Canales" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/adn40.png", ADN40
 https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" group-title="Otros Canales" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/canal_26_aguascalientes.png", CANAL 26 AGUASCALIENTES
