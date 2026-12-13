@@ -149,7 +149,7 @@ http://200.108.187.214:8000/play/a0al/index.m3u8
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=true
 #EXTINF:-1 tvg-id="tooncast" tvg-name="" group-title="Lista TV3" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/tooncast.png", Tooncast
-http://181.78.23.162:8000/play/a0bu/index.m3u8
+https://streaming.onnethn.com/TOONCAST/playlist.m3u8
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=true
 #EXTINF:-1 tvg-id="nick_junior_mexico" tvg-name="" group-title="Lista TV3" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/nick_jr.png", Nick Jr
@@ -220,7 +220,7 @@ https://5fc584f3f19c9.streamlock.net/canal22/videocanal22/chunklist_w432012015.m
 #EXTINF:-1 tvg-id="CANAL DEL CONGRESO" tvg-name="" group-title="Lista TV3" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/145_congreso.png", 145 Congreso
 https://ccstreaming.packet.mx/WebRTCAppEE/streams/45.2_kd5oiNTTWO0gEOFc423456787er_adaptive.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" group-title="Lista TV3" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/152_mvstv.png", 152 MVSTV
-https://www.dailymotion.com/cdn/manifest/video/x8oj9ul.m3u8?sec=R57h5WDVSxwgSryOjo-JvUf7o2VekBmoWFZO1-KjEWhq4oXrHhlxkL91GojQKB0m&dmTs=385879&dmV1st=5E521B7DB3813F8F3DF28AAD3B886CBE
+https://dish.akamaized.net/Content/HLS_HLS_CLR/Live/channel(mvs)/variant.m3u8
 #EXTINF:-1 tvg-id="foro_tv" tvg-name="" group-title="Lista TV3" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/foro_tv.png", Foro Tv
 http://38.65.175.116:8000/play/a0ny/index.m3u8
 ##EXTVLCOPT:network-caching=1000
@@ -334,7 +334,7 @@ http://181.78.105.146:8800/play/a043
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=true
 #EXTINF:-1 tvg-id="tcm_mexico" tvg-name="" group-title="Lista TV3" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/tcm.png", TCM
-http://200.57.28.141:8540/play/a03r
+https://streaming.onnethn.com/TCM_HD/playlist.m3u8
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=true
 #EXTINF:-1 tvg-id="unicable" tvg-name="" group-title="Lista TV3" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/unicable.png", UNICABLE
@@ -382,7 +382,7 @@ http://pe.shortgod.com/colaloca21/tv3.php?id=27985
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=true
 #EXTINF:-1 tvg-id="discovery_science_latinoamerica" tvg-name="" group-title="Lista TV3" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/discovery_science.png", DISCOVERY SCIENCE
-http://200.57.28.141:8540/play/a0lc
+https://cdnbarinas.tvzamora.com/dscience/index.m3u8
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=true
 #EXTINF:-1 tvg-id="discovery_turbo_latinoamerica" tvg-name="" group-title="Lista TV3" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/discovery_turbo.png", DISCOVERY TURBO
@@ -478,7 +478,7 @@ http://38.65.175.116:8000/play/a0km/index.m3u8
 #EXTINF:-1 tvg-id="adrenalina_sports_network" tvg-name="" group-title="Deporte" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/adrenalinasport_network.png", AdrenalinaSport Network
 http://pe.shortgod.com/pawor201/tv5.php?id=3158
 #EXTINF:-1 tvg-id="" tvg-name="" group-title="Deporte" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/fueltv.png", FuelTv
-http://stitcher-ipv4.pluto.tv/v1/stitch/embed/hls/channel/60f1673d0e4370000784dc61/master.m3u8
+https://amg01074-fueltv-fueltvau-samsungau-g09kq.amagi.tv/playlist/amg01074-fueltv-fueltvau-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-id="cnn_internacional" tvg-name="" group-title="Noticias" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/350_cnn_us.png", 350 CNN US
 https://m3u-editor.com/serve/99c44300-ca0a-11ee-b1fe-b98976305a99/1089239019
 #EXTINF:-1 tvg-id="CNN EN ESPAÑOL" tvg-name="" group-title="Noticias" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/350_cnn_lat.png", 350 CNN LAT
@@ -522,13 +522,13 @@ http://streamsy.online:2999/happy2024/newyear/1662
 #EXTINF:-1 tvg-id="universal_comedy" tvg-name="" group-title="Lista TV3" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/universal_comedy_hd.png", UNIVERSAL COMEDY HD
 http://200.57.28.141:8540/play/a055
 #EXTINF:-1 tvg-id="universal_crime" tvg-name="" group-title="Lista TV3" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/universal_crime_hd.png", UNIVERSAL CRIME HD
-http://200.57.28.141:8540/play/a054
+https://xumo-xumoent-vc-107-xmuvk.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-id="universal_reality" tvg-name="" group-title="Lista TV3" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/universal_reality_hd.png", UNIVERSAL REALITY HD
 http://200.57.28.141:8540/play/a053
 #EXTINF:-1 tvg-id="universal_premiere" tvg-name="" group-title="Películas" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/universal_premiere_hd.png", UNIVERSAL PREMIERE HD
 http://200.57.28.141:8540/play/a051
 #EXTINF:-1 tvg-id="golden_mexico" tvg-name="" group-title="Películas" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/golden.png", GOLDEN
-http://200.57.28.141:8540/play/a03q
+https://rpn.bozztv.com/gusa/gusa-goldentv/index.m3u8
 #EXTINF:-1 tvg-id="golden_plus" tvg-name="" group-title="Películas" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/golden_plus.png", GOLDEN PLUS
 #EXTVLCOPT:http-user-ag=CCCCC
 https://vivo.lamtv.tv:8081/a/0068/playlist.m3u8
@@ -557,9 +557,9 @@ http://200.108.187.214:8000/play/a0ji/index.m3u8
 #EXTINF:-1 tvg-id="star_channel_mexico" tvg-name="" group-title="Películas" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/star_ch.png", STAR CH 
 http://38.65.175.116:8000/play/a08v/index.m3u8
 #EXTINF:-1 tvg-id="sony_movies_latinoamerica" tvg-name="" group-title="Películas" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/sony_movies_hd.png", Sony Movies HD
-http://200.57.28.141:8540/play/a02l
+https://a-cdn.klowdtv.com/live1/smc_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="pasiones_latinoamerica" tvg-name="" group-title="Películas" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/pasiones_hd.png", Pasiones HD
-http://200.57.28.141:8540/play/a06d
+https://cdnbarinas.tvzamora.com/pasiones/index.m3u8
 #EXTINF:-1 tvg-id="paramount_channel_mexico" tvg-name="" group-title="Películas" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/388_paramount.png", 388 Paramount
 http://181.78.105.146:2000/play/a01s/index.m3u8
 #EXTINF:-1 tvg-id="amc_mexico" tvg-name="" group-title="Películas" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/amc.png", AMC
@@ -571,7 +571,7 @@ https://cdn.elsalvadordigital.com:1936/wowtv/smil:wowtv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" group-title="Películas" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/cine_premium_hd.png", Cine Premium HD
 http://200.57.28.141:8540/play/a0k8
 #EXTINF:-1 tvg-id="de_pelicula" tvg-name="" group-title="Películas" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/de_pelicula.png", DE PELICULA
-http://45.68.35.218:4001/play/a00e/index.m3u8
+https://cdnbarinas.tvzamora.com/depelicula/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" group-title="Películas" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/de_pelicula_plus.png", DE PELICULA PLUS
 http://streamsy.online:2999/happy2024/newyear/1699
 #EXTINF:-1 tvg-id="Aa3cine" tvg-name="" group-title="Películas" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/a3cine.png", A3CINE
@@ -601,7 +601,7 @@ http://38.65.175.116:8000/play/a0lr/index.m3u8
 #EXTINF:-1 tvg-id="bandamax" tvg-name="" group-title="Musica" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/bandamax.png", BANDAMAX
 http://streamsy.online:2999/happy2024/newyear/1634
 #EXTINF:-1 tvg-id="telehit" tvg-name="" group-title="Musica" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/telehit.png", Telehit
-http://181.78.105.146:2000/play/a091/index.m3u8
+https://cdnbarinas.tvzamora.com/telehit/index.m3u8
 #EXTINF:-1 tvg-id="telehit_musica_plus" tvg-name="" group-title="Musica" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/telehit_plus.png", TELEHIT PLUS
 http://45.68.35.218:4001/play/a00p/index.m3u8
 #EXTINF:-1 tvg-id="video_rola" tvg-name="" group-title="Musica" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/268_videorola.png", 268 VideoRola
@@ -611,7 +611,7 @@ https://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" group-title="Musica" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/kiss_tv.png", Kiss tv
 http://194.76.186.146:8000/play/a05t/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" group-title="Musica" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/conecta_tv.png", Conecta TV
-https://stream8.mexiserver.com/conectatv/conectatv/playlist.m3u8?PlaylistM3UCL
+https://stream8.mexiserver.com:19360/conectatvx/conectatvx.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" group-title="Musica" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/tv_lobo.png", TV Lobo
 https://5ca9af4645e15.streamlock.net/lobodurango/videolobodurango/playlist.m3u8
 #EXTINF:-1 tvg-id="tnt_novelas_mexico" tvg-name="" group-title="Musica" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/tnt_novelas.png", TNT NOVELAS
