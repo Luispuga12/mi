@@ -286,7 +286,7 @@ http://38.65.175.116:8000/play/a0db/index.m3u8
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=true
 #EXTINF:-1 tvg-id="distrito_comedia" tvg-name="" group-title="Lista TV3" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/distrito_comedia.png", Distrito Comedia
-http://200.57.28.141:8540/play/a0fi
+https://cdnbarinas.tvzamora.com/distritocomedia/index.m3u8
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=true
 #EXTINF:-1 tvg-id="" tvg-name="" group-title="Lista TV3" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/telecentro_-_rd.png", Telecentro
