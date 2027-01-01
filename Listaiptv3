@@ -46,7 +46,7 @@ https://5ca9af4645e15.streamlock.net/nuevetv/videonuevetv/chunklist_w1736945143.
 #EXTINF:-1 tvg-id="" tvg-name="" group-title="Otros Canales" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/tv_mas.png", TV Mas
 https://5ca9af4645e15.streamlock.net/rtv/videortv/playlist.m3u8
 #EXTINF:-1 tvg-id="azteca_7" tvg-name="" group-title="Otros Canales" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/az_7.png", AZ 7
-https://mdstrm.com/live-stream-playlist/609ad46a7a441137107d7a81.m3u8
+https://mdstrm.com/live-stream-playlist/67da2962c4eed1a805b30e61.m3u8?_=1798846365038&dnt=true&dual_render=1&player=607868647ef7d607f13d0adb&access_token=UAaxRBqhT9YiraykXFVyEd8QwuvUxe3s4QrlDknKyc3oQls2HhG7kBik03TrazUhipWtqyaHoWq&uid=tvhGwXJZXYuPiYWrmIOggI8oIfKXCVTm&sid=Dil6exL3DVlSiGMBEy1LtpKNfW2AcCVZ&pid=6j5P9bI0Hw1xbcGFcS9BG1mEfEpY5DRz&an=lightning-player&at=web-app&av=v1.0.138&sc=0&ref=www.tvazteca.com&res=1920x1080&ext_pb=0&CMCD=cid%3D%2267da2962c4eed1a805b30e61%22%2Cmtp%3D500%2Cot%3Dm%2Csf%3Dh%2Csid%3D%226j5P9bI0Hw1xbcGFcS9BG1mEfEpY5DRz%22%2Csu
 #EXTINF:-1 tvg-id="" tvg-name="" group-title="Otros Canales" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/multimedios_mty.png", MULTIMEDIOS MTY
 https://mdstrm.com/live-stream-playlist/57b4dbf5dbbfc8f16bb63ce1.m3u8?uid=tvhGwXJZXYuPiYWrmIOggI8oIfKXCVTm&sid=B4fC1bXC9LD4wUld6GSWBm7Gyrl7Po5F&pid=4wfvYODJiCN3NpsCBV3SIW7pc3hIivJQ&pid_dvr=maDxZ8hgVrMTiQFspFvO5XnISV3kukn8&an=multimedios-radio-app-web&at=web-app&av=v7.1.25&ref=https%3A%2F%2Fwww.multimediostv.com%2F&res=1018x570&without_cookies=false&listenerid=&dnt=true&adInsertionSessionId=66f9d80b-add1-4ef0-8f87-58153e700cbd&CMCD=cid%3D%2257b4dbf5dbbfc8f16bb63ce1%22%2Cmtp%3D500%2Cot%3Dm%2Csf%3Dh%2Csid%3D%224wfvYODJiCN3NpsCBV3SIW7pc3hIivJQ%22%2Csu
 #EXTINF:-1 tvg-id="" tvg-name="" group-title="Otros Canales" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/tve.png", Tve 
@@ -76,7 +76,7 @@ https://rt-esp.rttv.com/dvr/rtesp/playlist_1600Kb.m3u8
 #EXTINF:-1 tvg-id="estrella_tv" tvg-name="" group-title="Otros Canales" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/estrella_tv.png", ESTRELLA TV
 https://estrellatv-roku.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="azteca_uno" tvg-name="AZTECA UNO" group-title="Otros Canales" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/azteca_uno.png", AZTECA UNO
-https://mdstrm.com/live-stream-playlist/609b243156cca108312822a6.m3u8
+https://mdstrm.com/live-stream-playlist/67da2951a9abb4cba6221759.m3u8?_=1798846445237&dnt=true&dual_render=1&player=6719b8b862e13bd63c85325f&access_token=02L1zwC9yyojSCddfbnA5BfeU1a75zLe8bDRFyjiyAG8ctcMsqYDjanu42zihXqt6UbtUSYNPkO&uid=tvhGwXJZXYuPiYWrmIOggI8oIfKXCVTm&sid=Dil6exL3DVlSiGMBEy1LtpKNfW2AcCVZ&pid=pjT9VxsL5oqK7Uwr7DdcOq7rXVz5uqCK&an=tv-azteca-en-vivo-app-web&at=web-app&av=v1.0.138&sc=0&ref=www.tvazteca.com&res=1920x1080&ext_pb=0&CMCD=cid%3D%2267da2951a9abb4cba6221759%22%2Cmtp%3D500%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22pjT9VxsL5oqK7Uwr7DdcOq7rXVz5uqCK%22%2Csu
 #EXTINF:-1 tvg-id="Quiero tv" tvg-name="" group-title="Otros Canales" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/quiero_tv.png", Quiero tv
 https://stream.ontvmx.com/ontv/ghxTYEQmKkB2UJyVuW/playlist.m3u8
 #EXTINF:-1 tvg-id="Capital 21" tvg-name="" group-title="Otros Canales" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/capital_21.png", Capital 21
