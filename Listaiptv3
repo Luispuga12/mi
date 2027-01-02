@@ -101,6 +101,7 @@ http://200.57.28.141:8540/play/a06e
 #EXTVLCOPT--http-reconnect=true
 #EXTINF:-1 tvg-id="comedy_central_mexico" tvg-name="" group-title="Lista TV3" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/21_-_252_comedy_central.png", 21 - 252 COMEDY CENTRAL
 http://200.108.187.214:8000/play/a0b3/index.m3u8
+https://streaming.onnethn.com/COMEDY_CENTRAL_HD/playlist.m3u8
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=true
 #EXTINF:-1 tvg-id="cartoon_network_mexico" tvg-name="" group-title="Lista TV3" tvg-logo="https://raw.githubusercontent.com/Luispuga12/mi/main/logos/23_-_290_cartoonnetwork.png", 23 - 290 CartoonNetwork
